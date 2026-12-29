@@ -67,31 +67,31 @@
 
         layer_0 {
             bindings = <
-&kp GRAVE          &kp N1            &kp N2        &kp N3         &kp N4     &kp N5                                     &kp N6         &kp N7  &kp N8     &kp N9    &kp N0           &kp SINGLE_QUOTE
-&kp RIGHT_BRACKET  &kp Q             &kp W         &kp E          &kp R      &kp T                                      &kp Y          &kp U   &kp I      &kp O     &kp P            &kp LEFT_BRACKET
-&kp TAB            &mt TAB A         &kp S         &kp D          &kp F      &kp G           &mkp LCLK     &mkp RCLK    &kp H          &kp J   &kp K      &kp L     &kp SEMICOLON    &kp MINUS
-&kp LEFT_SHIFT     &mt LEFT_SHIFT Z  &kp X         &kp C          &kp V      &kp B           &kp LEFT_GUI  &kp DEL      &kp N          &kp M   &kp COMMA  &kp DOT   &mt SLASH UP     &kp EQUAL
-&kp BACKSLASH      &kp ESCAPE        &kp LEFT_GUI  &kp BACKSPACE  &kp LCTRL  &kp LEFT_SHIFT  &lt 1 SPACE   &lt 2 ENTER  &kp RIGHT_ALT  &none   &none      &kp LEFT  &mt C_MENU DOWN  &kp RIGHT
+&kp GRAVE          &kp N1            &kp N2        &kp N3         &kp N4     &kp N5                                        &kp N6         &kp N7  &kp N8     &kp N9    &kp N0           &kp SINGLE_QUOTE
+&kp RIGHT_BRACKET  &kp Q             &kp W         &kp E          &kp R      &kp T                                         &kp Y          &kp U   &kp I      &kp O     &kp P            &kp LEFT_BRACKET
+&kp TAB            &mt TAB A         &kp S         &kp D          &kp F      &kp G           &mkp LCLK        &mkp RCLK    &kp H          &kp J   &kp K      &kp L     &kp SEMICOLON    &kp MINUS
+&kp LEFT_SHIFT     &mt LEFT_SHIFT Z  &kp X         &kp C          &kp V      &kp B           &kp PRINTSCREEN  &kp DEL      &kp N          &kp M   &kp COMMA  &kp DOT   &mt SLASH UP     &kp EQUAL
+&kp BACKSLASH      &kp ESCAPE        &kp LEFT_GUI  &kp BACKSPACE  &kp LCTRL  &kp LEFT_SHIFT  &lt 1 SPACE      &lt 2 ENTER  &kp RIGHT_ALT  &none   &none      &kp LEFT  &mt C_MENU DOWN  &kp RIGHT
             >;
         };
 
         layer_1 {
             bindings = <
-&trans  &kp F1           &kp F2        &kp F3         &kp F4        &kp F5                        &kp F6        &kp F7         &kp F8        &kp F9                &kp F10                &kp F11
-&trans  &kp NUMBER_1     &kp NUMBER_2  &kp NUMBER_3   &kp NUMBER_4  &kp NUMBER_5                  &kp NUMBER_6  &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9          &kp NUMBER_0           &kp F12
-&trans  &kp ESC          &kp LANG1     &kp BACKSPACE  &kp DEL       &none         &to 4   &trans  &kp EQUAL     &kp SLASH      &kp ASTERISK  &kp MINUS             &kp PLUS               &trans
-&trans  &kp EXCLAMATION  &kp AT        &kp HASH       &kp DOLLAR    &kp PERCENT   &to 3   &trans  &kp CARET     &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
-&trans  &trans           &trans        &trans         &trans        &trans        &trans  &trans  &trans        &trans         &trans        &trans                &trans                 &trans
+&trans  &kp F1           &kp F2        &kp F3                &kp F4        &kp F5                        &kp F6        &kp F7         &kp F8        &kp F9                &kp F10                &kp F11
+&trans  &kp NUMBER_1     &kp NUMBER_2  &kp NUMBER_3          &kp NUMBER_4  &kp NUMBER_5                  &kp NUMBER_6  &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9          &kp NUMBER_0           &kp F12
+&trans  &kp CARET        &kp TILDE     &kp NON_US_BACKSLASH  &kp PIPE      &none         &to 4   &trans  &kp EQUAL     &kp SLASH      &kp ASTERISK  &kp MINUS             &kp PLUS               &trans
+&trans  &kp EXCLAMATION  &kp AT        &kp HASH              &kp DOLLAR    &kp PERCENT   &to 3   &trans  &kp CARET     &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
+&trans  &trans           &trans        &trans                &trans        &trans        &trans  &trans  &trans        &trans         &trans        &trans                &trans                 &trans
             >;
         };
 
         layer_2 {
             bindings = <
-&trans  &trans        &trans        &trans  &trans  &trans                                     &trans         &trans    &trans    &trans     &trans   &trans
-&trans  &kp F1        &kp F2        &kp F3  &kp F4  &kp F5                                     &kp F6         &kp F7    &kp F8    &kp F9     &kp F10  &trans
-&trans  &none         &none         &none   &none   &kp SCROLLLOCK   &none    &none            &kp PAGE_UP    &kp HOME  &kp UP    &kp END    &kp F11  &trans
-&trans  &kp C_VOL_DN  &kp C_VOL_UP  &none   &none   &kp PAUSE_BREAK  &kp INS  &kp PRINTSCREEN  &kp PAGE_DOWN  &kp LEFT  &kp DOWN  &kp RIGHT  &kp F12  &trans
-&trans  &trans        &trans        &trans  &trans  &trans           &trans   &trans           &trans         &trans    &trans    &trans     &trans   &trans
+&trans  &trans            &trans             &trans  &trans  &trans                            &trans         &trans    &trans            &trans             &trans   &trans
+&trans  &kp F1            &kp F2             &kp F3  &kp F4  &kp F5                            &kp F6         &kp F7    &kp F8            &kp F9             &kp F10  &trans
+&trans  &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &none   &none   &kp SCROLLLOCK   &none    &none   &kp PAGE_UP    &kp HOME  &kp LEFT_BRACE    &kp RIGHT_BRACE    &kp F11  &trans
+&trans  &kp C_VOL_DN      &kp C_VOL_UP       &none   &none   &kp PAUSE_BREAK  &kp INS  &to 4   &kp PAGE_DOWN  &kp END   &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp F12  &trans
+&trans  &trans            &trans             &trans  &trans  &trans           &trans   &trans  &trans         &trans    &trans            &trans             &trans   &trans
             >;
         };
 
@@ -100,7 +100,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans          &trans          &trans           &trans             &trans            &trans
 &trans  &trans  &trans  &trans  &trans  &trans                  &none           &msc SCRL_LEFT  &msc SCRL_RIGHT  &none              &kp RC(PLUS)      &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &msc SCRL_UP    &mkp LCLK       &mkp RCLK        &kp LC(PAGE_UP)    &kp LC(MINUS)     &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &to 0   &trans  &msc SCRL_DOWN  &mkp MB4        &mkp MB5         &kp LC(PAGE_DOWN)  &kp LC(NUMBER_0)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &to 0   &to 0   &msc SCRL_DOWN  &mkp MB4        &mkp MB5         &kp LC(PAGE_DOWN)  &kp LC(NUMBER_0)  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans          &trans          &trans           &trans             &trans            &trans
             >;
         };
@@ -110,7 +110,7 @@
 &trans  &trans        &trans        &trans        &trans        &trans                  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &bt BT_CLR    &trans        &trans        &trans        &trans                  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &sys_reset    &trans        &trans        &trans        &trans  &to 0   &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &sys_reset    &trans        &trans        &trans        &trans  &to 0   &to 0   &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans        &trans        &trans        &trans        &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
