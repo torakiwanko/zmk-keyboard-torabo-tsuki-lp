@@ -68,7 +68,7 @@
         layer_0 {
             bindings = <
 &kp GRAVE          &kp N1            &kp N2        &kp N3         &kp N4     &kp N5                                     &kp N6         &kp N7  &kp N8     &kp N9    &kp N0           &kp SINGLE_QUOTE
-&kp RIGHT_BRACKET  &mt ESC Q         &kp W         &kp E          &kp R      &kp T                                      &kp Y          &kp U   &kp I      &kp O     &kp P            &kp LEFT_BRACKET
+&kp RIGHT_BRACKET  &kp Q             &kp W         &kp E          &kp R      &kp T                                      &kp Y          &kp U   &kp I      &kp O     &kp P            &kp LEFT_BRACKET
 &kp TAB            &mt TAB A         &kp S         &kp D          &kp F      &kp G           &mkp LCLK     &mkp RCLK    &kp H          &kp J   &kp K      &kp L     &kp SEMICOLON    &kp MINUS
 &kp LEFT_SHIFT     &mt LEFT_SHIFT Z  &kp X         &kp C          &kp V      &kp B           &kp LEFT_GUI  &kp DEL      &kp N          &kp M   &kp COMMA  &kp DOT   &mt SLASH UP     &kp EQUAL
 &kp BACKSLASH      &kp ESCAPE        &kp LEFT_GUI  &kp BACKSPACE  &kp LCTRL  &kp LEFT_SHIFT  &lt 1 SPACE   &lt 2 ENTER  &kp RIGHT_ALT  &none   &none      &kp LEFT  &mt C_MENU DOWN  &kp RIGHT
